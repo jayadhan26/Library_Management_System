@@ -1,0 +1,65 @@
+# Library Management System
+
+A complete **MySQL** database for managing a library system with books, authors, members, and issuing functionality.
+
+## Features
+
+- Manage Authors, Categories, Books, and Members
+- Issue and Return Books
+- Track Available Copies
+- Advanced SQL Queries (Joins, Aggregates, Subqueries)
+- Views, Stored Procedures, and Triggers
+
+## Database Schema
+
+### Tables:
+1. **Authors** — Stores author details
+2. **Categories** — Book categories (Science, Fiction, etc.)
+3. **Books** — Main book information with foreign keys
+4. **Members** — Library members
+5. **Issued_Books** — Records of issued books
+
+## SQL Concepts Demonstrated
+
+- DDL (CREATE TABLE, ALTER)
+- DML (INSERT, UPDATE, DELETE, SELECT)
+- Constraints (PRIMARY KEY, FOREIGN KEY, UNIQUE)
+- Joins (INNER JOIN)
+- Aggregate Functions + GROUP BY + HAVING
+- Subqueries
+- Views
+- Stored Procedures
+- Triggers (Automatic stock update on issue)
+
+## How to Run
+
+1. Open MySQL Workbench / Command Line
+2. Run the entire `Library_Management.sql` file
+3. Database `Library_Management_System` will be created automatically
+
+## Sample Data
+
+- 5 Authors
+- 5 Categories
+- 5 Books
+- 4 Members
+- Few Issued Books
+
+## Key Queries Included
+
+- Books with more than 5 copies
+- Books sorted by published year
+- Member + Issued Book details
+- Total books, max/min/avg copies
+- Search using LIKE and BETWEEN
+- View for Book Details
+
+## Trigger Functionality
+
+When a book is issued, `available_copies` is **automatically reduced** using a Trigger.
+
+---
+
+**Tech Stack:** MySQL, SQL (DDL, DML, DCL)
+
+**Project Type:** Academic / Portfolio Project
